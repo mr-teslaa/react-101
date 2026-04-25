@@ -1,0 +1,13 @@
+/* CARD */
+.card {
+    background-color: #535bf2;
+    box-shadow: rgba(255, 255, 255, 0.308) 0px 1px 4px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* Button */
+.btn-white {
+    background: #ffffff;
+    color: #535bf2;
+}
